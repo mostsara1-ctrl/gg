@@ -1,0 +1,101 @@
+:root {
+    --primary: #5c67f2;
+    --success: #00c853;
+    --error: #ff3d00;
+    --bg: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.app-container {
+    background: #ffffff;
+    width: 95%;
+    max-width: 600px;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.header-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    color: #636e72;
+    font-weight: bold;
+}
+
+.image-container {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 20px;
+    background: #f1f2f6;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-container img {
+    max-width: 80%;
+    max-height: 80%;
+}
+
+.word-display {
+    font-size: 40px;
+    font-weight: bold;
+    color: #2d3436;
+    margin-bottom: 25px;
+    background: #f1f2f6;
+    padding: 10px 30px;
+    border-radius: 15px;
+    display: inline-block;
+}
+
+.slots-area {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    direction: rtl; /* الترتيب من اليمين لليسار */
+}
+
+.slot {
+    width: 60px;
+    height: 60px;
+    border: 3px solid #dfe6e9;
+    border-radius: 12px;
+    font-size: 24px;
+    text-align: center;
+    outline: none;
+}
+
+.slot.correct { border-color: var(--success); background: #e8f5e9; }
+.slot.wrong { border-color: var(--error); background: #ffebee; }
+
+button {
+    padding: 12px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+}
+
+.check-btn { background: var(--primary); }
+.next-btn { background: #636e72; }
+.retry-btn { background: #fdcb6e; color: black; display: none; }
+
+#feedback {
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-size: 20px;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق الوعي الفونولوجي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+    <div class="header-info">
+        <div id="progress">الكلمة: 1 / 100</div>
+        <div id="score">أحسنت: 0</div>
+    </div>
+
+    <div class="image-container">
+        <img id="main-img" src="" alt="جاري تحميل الصورة...">
+    </div>
+
+    <div class="word-display" id="main-word">الكلمة</div>
+
+    <div class="slots-area" id="slots-parent">
+        <input type="text" class="slot" id="s0" maxlength="4" placeholder="1">
+        <input type="text" class="slot" id="s1" maxlength="4" placeholder="2">
+        <input type="text" class="slot" id="s2" maxlength="4" placeholder="3">
+        <input type="text" class="slot" id="s3" maxlength="4" placeholder="4">
+        <input type="text" class="slot" id="s4" maxlength="4" placeholder="5">
+    </div>
+
+    <div id="feedback"></div>
+
+    <div class="buttons">
+        <button id="btn-check" class="check-btn" onclick="verify()">تحقق</button>
+        <button id="btn-retry" class="retry-btn" onclick="retry()">حاول ثانية</button>
+        <button id="btn-next" class="next-btn" onclick="nextWord()">التالي</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
